@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-07-24T10:29:41",
+    "dish": "Chocolate Fondue",
+    "mood": "romantic",
+    "liked": false
+  },
+  {
+    "timestamp": "2026-07-24T10:29:47",
+    "dish": "Chocolate Fondue",
+    "mood": "romantic",
+    "liked": true
+  },
+  {
+    "timestamp": "2026-07-24T11:51:08",
+    "dish": "Oatmeal with Banana",
+    "mood": "stressed",
+    "liked": false
+  },
+  {
+    "timestamp": "2026-07-24T11:51:45",
+    "dish": "Dark Chocolate (70%+)",
+    "mood": "stressed",
+    "liked": true
+  },
+  {
+    "timestamp": "2026-07-27T10:49:35",
+    "dish": "Smoothie Bowl",
+    "mood": "energetic",
+    "liked": true
+  },
+  {
+    "timestamp": "2026-07-27T10:49:46",
+    "dish": "Grilled Fish Tacos",
+    "mood": "energetic",
+    "liked": false
+  }
+]

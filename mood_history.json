@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2026-07-24T09:51:49",
+    "mood": "stressed",
+    "text": "little bit spacy\n",
+    "confidence": 0.142
+  },
+  {
+    "timestamp": "2026-07-24T09:55:27",
+    "mood": "stressed",
+    "text": "little bit spacy\n",
+    "confidence": 0.142
+  },
+  {
+    "timestamp": "2026-07-24T09:56:18",
+    "mood": "happy",
+    "text": "i am feeling exhausted\n",
+    "confidence": 0.156
+  },
+  {
+    "timestamp": "2026-07-24T09:56:35",
+    "mood": "happy",
+    "text": "i am feeling extremely happy\n",
+    "confidence": 0.175
+  },
+  {
+    "timestamp": "2026-07-24T09:57:16",
+    "mood": "bored",
+    "text": "i am feeling bored\n",
+    "confidence": 0.16
+  },
+  {
+    "timestamp": "2026-07-24T09:57:48",
+    "mood": "angry",
+    "text": "angry\n",
+    "confidence": 0.208
+  },
+  {
+    "timestamp": "2026-07-24T11:53:27",
+    "mood": "sad",
+    "text": "mixed mood sometime happy and sad",
+    "confidence": 0.173
+  },
+  {
+    "timestamp": "2026-07-25T08:46:28",
+    "mood": "angry",
+    "text": "I've had a long day at work , I'm exhausted",
+    "confidence": 0.148
+  },
+  {
+    "timestamp": "2026-07-28T10:10:53",
+    "mood": "sad",
+    "text": "I am little bit tired and also want spicy and light weight food",
+    "confidence": 0.175
+  },
+  {
+    "timestamp": "2026-07-30T10:30:04",
+    "mood": "romantic",
+    "text": "I feel extreme romantic",
+    "confidence": 0.157
+  }
+]
